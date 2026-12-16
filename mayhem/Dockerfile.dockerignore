@@ -1,0 +1,7 @@
+# Build context for mayhem/Dockerfile: the full repo incl. .git (the grader uses it), minus local
+# build trees build.sh creates (they are recreated in the image).
+mayhem/build-*/
+build/
+*.o
+*.a
+*.so

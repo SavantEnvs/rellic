@@ -1,0 +1,11 @@
+project: savantenvs/rellic
+target: decomp
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/decomp/testsuite
+
+cmds:
+  - cmd: /mayhem/afl_decomp @@
+    afl: true
+    timeout: 10
